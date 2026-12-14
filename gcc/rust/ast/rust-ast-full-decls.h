@@ -54,6 +54,7 @@ class LifetimeParam;
 class ConstGenericParam;
 class TraitItem;
 class AssociatedItem;
+struct MacroInvocData;
 struct Crate;
 class PathExpr;
 
@@ -77,6 +78,7 @@ class QualifiedPathInType;
 class ExprWithBlock;
 class LiteralExpr;
 class AttrInputLiteral;
+class AttrInputExpr;
 class MetaItemLitExpr;
 class MetaItemPathExpr;
 class OperatorExpr;
@@ -127,6 +129,7 @@ class RangeToExpr;
 class RangeFullExpr;
 class RangeFromToInclExpr;
 class RangeToInclExpr;
+class BoxExpr;
 class ReturnExpr;
 class TryExpr;
 class UnsafeBlockExpr;
@@ -156,6 +159,7 @@ struct InlineAsmTemplatePiece;
 struct TupleClobber;
 struct TupleTemplateStr;
 class InlineAsm;
+class LlvmInlineAsm;
 
 // rust-stmt.h
 class EmptyStmt;
@@ -170,6 +174,7 @@ class TypeBoundWhereClauseItem;
 class WhereClause;
 class SelfParam;
 class FunctionQualifiers;
+class VariadicParam;
 class FunctionParam;
 struct Visibility;
 class VisItem;
@@ -182,6 +187,7 @@ class UseTreeRebind;
 class UseDeclaration;
 class Function;
 class TypeAlias;
+class TraitAlias;
 class Struct;
 class StructField;
 class StructStruct;
@@ -268,6 +274,7 @@ class BareFunctionType;
 
 // rust-builtin-ast-nodes.h
 class FormatArgs;
+class OffsetOf;
 } // namespace AST
 } // namespace Rust
 

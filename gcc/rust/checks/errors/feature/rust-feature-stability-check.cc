@@ -24,6 +24,7 @@
 #include "rust-hir-map.h"
 #include "rust-hir.h"
 #include "rust-item.h"
+#include "rust-macro.h"
 
 namespace Rust {
 namespace HIR {

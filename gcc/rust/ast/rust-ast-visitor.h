@@ -22,9 +22,6 @@
 
 // full include not required - only forward decls
 #include "rust-ast-full-decls.h"
-#include "rust-ast.h"
-#include "rust-item.h"
-#include "rust-path.h"
 #include "rust-system.h"
 #include "rust-stacked-contexts.h"
 

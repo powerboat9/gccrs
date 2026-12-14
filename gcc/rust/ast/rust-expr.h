@@ -7,7 +7,6 @@
 #include "rust-ast.h"
 #include "rust-common.h"
 #include "rust-path.h"
-#include "rust-macro.h"
 #include "rust-operators.h"
 
 namespace Rust {

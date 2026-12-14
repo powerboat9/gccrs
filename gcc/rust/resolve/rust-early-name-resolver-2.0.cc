@@ -34,6 +34,7 @@
 #include "rust-identifier-path.h"
 #include "rust-session-manager.h"
 #include "rust-edition.h"
+#include "rust-macro.h"
 
 namespace Rust {
 namespace Resolver2_0 {

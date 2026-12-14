@@ -20,6 +20,7 @@
 
 #include "rust-feature.h"
 #include "rust-ast-visitor.h"
+#include "rust-mapping-common.h"
 
 namespace Rust {
 namespace Features {

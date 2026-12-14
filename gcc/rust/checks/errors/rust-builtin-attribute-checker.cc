@@ -21,6 +21,7 @@
 #include "rust-attributes.h"
 #include "rust-attribute-values.h"
 #include "rust-session-manager.h"
+#include "rust-macro.h"
 
 namespace Rust {
 namespace Analysis {

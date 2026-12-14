@@ -23,6 +23,7 @@
 #include "rust-ast.h"
 #include "rust-expr.h"
 #include "rust-path.h"
+#include "rust-item.h"
 
 namespace Rust {
 namespace AST {
